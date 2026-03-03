@@ -1,0 +1,16 @@
+.header {
+  background: $primary;
+  color: $white;
+  padding: 2rem 0;
+  text-align: center;
+  
+  &__title {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  &__subtitle {
+    font-size: 1rem;
+    opacity: 0.8;
+  }
+}

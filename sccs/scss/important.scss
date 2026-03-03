@@ -1,0 +1,27 @@
+.important {
+  background: $primary;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}
+
+.important-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: rgba($white, 0.1);
+  padding: 0.6rem 1rem;
+  color: $white;
+  
+  &__badge {
+    background: $secondary;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+  }
+}

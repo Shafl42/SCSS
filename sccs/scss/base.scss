@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #333;
+  background: $light;
+}
+
+.container {
+  @include container;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: $primary;
+  border-bottom: 2px solid $secondary;
+  padding-bottom: 0.5rem;
+  
+  &--light {
+    color: $white;
+    border-bottom-color: $white;
+  }
+}
